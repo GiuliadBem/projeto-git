@@ -1,1 +1,2 @@
 Versão inicial do app
+Nova funcionalidade sendo testada
