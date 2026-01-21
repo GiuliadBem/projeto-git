@@ -1,2 +1,2 @@
 Versão inicial do app
-Nova funcionalidade sendo testada
+Login com email
