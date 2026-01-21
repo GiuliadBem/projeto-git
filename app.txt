@@ -1,2 +1,3 @@
 Versão inicial do app
 Login com username
+Login com email
