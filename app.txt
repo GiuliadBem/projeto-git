@@ -1,3 +1,4 @@
 Versão inicial do app
 Login com username
 Login com email
+Tela de perfil do usuário
